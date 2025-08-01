@@ -1,0 +1,210 @@
+{
+    "accessibility.signals.terminalBell": {
+        "sound": "on"
+    },
+    "terminal.integrated.enableVisualBell": true,
+    "workbench.sideBar.location": "right",
+    "editor.minimap.enabled": false,
+    "editor.stickyScroll.enabled": false,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "editor.scrollbar.horizontalScrollbarSize": 1,
+    "editor.scrollbar.verticalScrollbarSize": 1,
+    "explorer.confirmDelete": false,
+    "workbench.colorCustomizations": {
+        "widget.shadow": "#ffffff00",
+
+    },
+    "editor.minimap.autohide": true,
+    "workbench.settings.applyToAllProfiles": [
+        "glassit.alpha"
+    ],
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 500,
+    "files.refactoring.autoSave": false,
+    "files.autoSaveWorkspaceFilesOnly": true,
+    "files.associations": {
+        "tmax": "c"
+    },
+    "breadcrumbs.enabled": false,
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+    "workbench.startupEditor": "none",
+    "liveServer.settings.AdvanceCustomBrowserCmdLine":"C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe", 
+    "workbench.iconTheme": "material-icon-theme",
+    "helium-icon-theme.showWelcomeMessage": false,
+    "editor.fontFamily": "JetBrains Mono",
+    "zenMode.showTabs": "single",
+    "vscode-neovim.neovimExecutablePaths.linux": "",
+    "vscode-neovim.neovimExecutablePaths.win32": "C:\\tools\\neovim\\nvim-win64\\bin\\nvim.exe",
+    "vscode-neovim.wslDistribution": "kali-linux",
+    "vscode-neovim.neovimInitVimPaths.win32": "C:\\Users\\Srijan\\.config\\nvim",
+    "scm.inputFontFamily": "JetBrains Mono",
+    "terminal.integrated.defaultProfile.windows": "Bash",
+    "editor.lineNumbers": "relative",
+    "explorer.confirmDragAndDrop": false,
+    "lldb.suppressUpdateNotifications": true,
+    "window.menuBarVisibility": "compact",
+    "window.commandCenter": false,
+    "workbench.layoutControl.enabled": false,
+    "editor.tabSize": 2,
+    "livePreview.httpHeaders": {
+    "Accept-Ranges": "bytes"
+    },
+    "glassit.alpha": 254,
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell"
+        },
+        "Command Prompt": {
+            "path": [
+                "${env:windir}\\Sysnative\\cmd.exe",
+                "${env:windir}\\System32\\cmd.exe"
+            ],
+            "args": [],
+            "icon": "terminal-cmd"
+        },
+        "Git Bash": {
+            "source": "Git Bash"
+        },
+        "Bash": {
+            "path": "C:\\Program Files\\Git\\bin\\bash.exe",
+            "args": [
+                "--login",
+                "-i"
+            ]
+        }
+    },
+    "terminal.integrated.defaultProfile.linux": "",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "html": false
+    },
+    "chat.commandCenter.enabled": false,
+    "github.copilot.advanced": {
+        
+    },
+
+//had to disable all this ai bullshit    
+    "editor.experimental.showHover": false,
+    "editor.showUnused": false,
+    "workbench.enableExperiments": false,
+    "editor.inlineSuggest.enabled": false,
+    "editor.inlineSuggest.showToolbar": "never",
+    "github.copilot.chat.agent.runTasks": false,
+    "github.copilot.chat.codeGeneration.useInstructionFiles": false,
+    "github.copilot.chat.followUps": "never",
+    "github.copilot.chat.useProjectTemplates": false,
+    "github.copilot.editor.enableCodeActions": false,
+    "github.copilot.renameSuggestions.triggerAutomatically": false,
+    "github.copilot.chat.copilotDebugCommand.enabled": false,
+    "github.copilot.chat.reviewSelection.enabled": false,
+    "github.copilot.chat.startDebugging.enabled": false,
+    "github.copilot.chat.edits.newNotebook.enabled": false,
+    "github.copilot.chat.edits.suggestRelatedFilesForTests": false,
+    "github.copilot.chat.edits.suggestRelatedFilesFromGitHistory": false,
+    "github.copilot.chat.newWorkspaceCreation.enabled": false,
+    "github.copilot.chat.search.semanticTextResults": false,
+    "github.copilot.chat.setupTests.enabled": false,
+    "telemetry.feedback.enabled": false,
+    "chat.extensionTools.enabled": false,
+    "chat.focusWindowOnConfirmation": false,
+
+    //themes
+    "editor.fontLigatures": true,
+    "editor.lineHeight": 22,
+    "workbench.colorTheme": "Tokyo Night",
+    "terminal.integrated.minimumContrastRatio": 1,
+    "editor.tokenColorCustomizations": {
+    "textMateRules": [
+     {
+      "scope": "punctuation.definition.tag",
+      "settings": {
+        "foreground": "#9ece6a" // Tokyo Night green
+                  }
+     }
+                    ]
+    },
+    "glassit.step": 1,
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.statusBar.visible": false,
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.executorMap": {
+
+
+        "javascript": "node",
+        "java": "cd $dir && javac $fileName && java $fileNameWithoutExt",
+        "c": "cd \"$(dirname $(echo $fullFileName | sed 's|\\\\|/|g' | sed 's|\\([A-Za-z]\\):|/\\L\\1|'))\" && gcc \"$(basename $fullFileName)\" -o output && ./output",
+        "zig": "zig run",
+        "cpp": "cd $dir && g++ $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "objective-c": "cd $dir && gcc -framework Cocoa $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "php": "php",
+        "python": "python -u",
+        "perl": "perl",
+        "perl6": "perl6",
+        "ruby": "ruby",
+        "go": "go run",
+        "lua": "lua",
+        "groovy": "groovy",
+        "powershell": "powershell -ExecutionPolicy ByPass -File",
+        "bat": "cmd /c",
+        "shellscript": "bash",
+        "fsharp": "fsi",
+        "csharp": "scriptcs",
+        "vbscript": "cscript //Nologo",
+        "typescript": "ts-node",
+        "coffeescript": "coffee",
+        "scala": "scala",
+        "swift": "swift",
+        "julia": "julia",
+        "crystal": "crystal",
+        "ocaml": "ocaml",
+        "r": "Rscript",
+        "applescript": "osascript",
+        "clojure": "lein exec",
+        "haxe": "haxe --cwd $dirWithoutTrailingSlash --run $fileNameWithoutExt",
+        "rust": "cd $dir && rustc $fileName && $dir$fileNameWithoutExt",
+        "racket": "racket",
+        "scheme": "csi -script",
+        "ahk": "autohotkey",
+        "autoit": "autoit3",
+        "dart": "dart",
+        "pascal": "cd $dir && fpc $fileName && $dir$fileNameWithoutExt",
+        "d": "cd $dir && dmd $fileName && $dir$fileNameWithoutExt",
+        "haskell": "runghc",
+        "nim": "nim compile --verbosity:0 --hints:off --run",
+        "lisp": "sbcl --script",
+        "kit": "kitc --run",
+        "v": "v run",
+        "sass": "sass --style expanded",
+        "scss": "scss --style expanded",
+        "less": "cd $dir && lessc $fileName $fileNameWithoutExt.css",
+        "FortranFreeForm": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "fortran-modern": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "fortran_fixed-form": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "fortran": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "sml": "cd $dir && sml $fileName",
+        "mojo": "mojo run",
+        "erlang": "escript",
+        "spwn": "spwn build",
+        "pkl": "cd $dir && pkl eval -f yaml $fileName -o $fileNameWithoutExt.yaml",
+        "gleam": "gleam run -m $fileNameWithoutExt"
+    },
+    "workbench.editor.editorActionsLocation": "hidden",
+    "editor.snippetSuggestions": "top",
+    "zenMode.centerLayout": false,
+    "zenMode.hideLineNumbers": false,
+    "workbench.activityBar.location": "hidden",
+    // in settings.json
+    "vim.enableNeovim": true,
+    "vim.neovimPath": "C:\\Program Files\\Neovim\\bin\\nvim.exe"
+
+    
+      
+}
